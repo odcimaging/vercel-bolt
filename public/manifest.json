@@ -1,0 +1,11 @@
+{
+  "name": "ChatPDF - Chat with any PDF",
+  "short_name": "ChatPDF",
+  "description": "Chat with any PDF document using AI. Get instant answers from your documents.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBFAFF",
+  "theme_color": "#635BFF",
+  "orientation": "portrait-primary",
+  "categories": ["productivity", "education", "utilities"]
+}
